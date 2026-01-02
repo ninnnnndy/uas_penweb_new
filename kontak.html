@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Sportivo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        .navbar {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            box-shadow: 0 4px 12px rgba(106, 17, 203, 0.3);
+            padding: 1rem 0;
+            border-bottom: none;
+        }
+
+        .navbar-brand {
+            color: white !important;
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            transition: transform 0.3s ease;
+        }
+
+        .navbar-brand:hover {
+            transform: scale(1.05);
+        }
+
+        .navbar-brand i {
+            color: #ffd700;
+            font-size: 1.8rem;
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.9) !important;
+            font-weight: 500;
+            padding: 0.5rem 1rem !important;
+            margin: 0 0.3rem;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: white !important;
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .nav-link.active {
+            color: white !important;
+            background: rgba(255, 215, 0, 0.2);
+            border: 1px solid rgba(255, 215, 0, 0.5);
+        }
+
+        .nav-link i {
+            margin-right: 0.4rem;
+        }
+
+        /* Badge Keranjang */
+        .nav-link .badge {
+            background: #ff4757;
+            font-size: 0.7rem;
+            padding: 0.25em 0.6em;
+        }
+
+        /* Dropdown Menu */
+        .dropdown-menu {
+            background: white;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 8px 20px rgba(106, 17, 203, 0.15);
+            padding: 0.5rem 0;
+        }
+
+        .dropdown-item {
+            color: #6a11cb;
+            padding: 0.6rem 1.5rem;
+            transition: all 0.2s ease;
+        }
+
+        .dropdown-item:hover {
+            background: rgba(106, 17, 203, 0.1);
+            color: #6a11cb;
+            padding-left: 1.8rem;
+        }
+
+        .dropdown-item i {
+            color: #6a11cb;
+            margin-right: 0.8rem;
+        }
+
+        .dropdown-divider {
+            margin: 0.5rem 1rem;
+            opacity: 0.2;
+        }
+
+        /* Style halaman kontak */
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .page-title {
+            color: #6a11cb;
+            font-weight: 700;
+            padding: 40px 0 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .page-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            border-radius: 2px;
+        }
+
+        .contact-section {
+            padding: 40px 0;
+        }
+
+        .contact-info {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding: 15px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background-color: rgba(106, 17, 203, 0.05);
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        .contact-content h5 {
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .contact-content p {
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .contact-link {
+            color: #6a11cb;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        .contact-link:hover {
+            color: #2575fc;
+            text-decoration: underline;
+        }
+
+        .store-hours {
+            background: linear-gradient(135deg, rgba(106, 17, 203, 0.05) 0%, rgba(37, 117, 252, 0.05) 100%);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .hours-table {
+            width: 100%;
+        }
+
+        .hours-table td {
+            padding: 8px 0;
+            color: #555;
+        }
+
+        .hours-table td:first-child {
+            font-weight: 500;
+            color: #333;
+        }
+
+        .map-section {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .map-placeholder {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            height: 300px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            margin-top: 20px;
+        }
+
+        .map-placeholder i {
+            font-size: 3rem;
+            color: #6a11cb;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            padding: 30px 0;
+            margin-top: 60px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: #6a11cb;
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                background: rgba(106, 17, 203, 0.95);
+                border-radius: 8px;
+                padding: 1rem;
+                margin-top: 1rem;
+            }
+            
+            .nav-link {
+                text-align: center;
+                margin: 0.3rem 0;
+            }
+            
+            .dropdown-menu {
+                background: white;
+                text-align: center;
+                margin: 0.5rem auto;
+                width: 80%;
+            }
+            
+            .contact-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-icon {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .page-title {
+                font-size: 1.8rem;
+                padding: 30px 0 15px;
+            }
+            
+            .contact-info,
+            .map-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="homepage.html">
+                <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="homepage.html">
+                            <i class="bi bi-house-door me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="promopage.html">
+                            <i class="bi bi-percent me-1"></i>Promo
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="keranjang.html">
+                            <i class="bi bi-cart3 me-1"></i>Keranjang
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                0
+                                <span class="visually-hidden">items in cart</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="kontak.html">
+                            <i class="bi bi-telephone me-1"></i>Kontak
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="informasi.html">
+                            <i class="bi bi-info-circle me-1"></i>Informasi
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" id="produkpage" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="bi bi-grid-3x3-gap me-1"></i>Produk
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="perlengkapan.html">Perlengkapan Olahraga</a></li>
+                            <li><a class="dropdown-item" href="perlengkapanfitness.html">Perlengkapan Fitness</a></li>
+                            <li><a class="dropdown-item" href="perlengkapanoutdoor.html">Perlengkapan Outdoor</a></li>
+                            <li><a class="dropdown-item" href="perlengkapancamp.html">Perlengkapan Camping</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="semuaprodukpage.html"><i class="bi bi-grid-3x3 me-2"></i>Semua Produk</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Konten Halaman Kontak -->
+    <div class="container">
+        <h1 class="page-title">Hubungi Sportivo</h1>
+        
+        <div class="contact-section">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <h4 class="mb-4">Informasi Kontak</h4>
+                        
+                        <!-- Telepon -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h5>Telepon</h5>
+                                <p>Hubungi kami untuk konsultasi produk dan pemesanan</p>
+                                <a href="tel:+62215551234" class="contact-link">
+                                    <i class="bi bi-phone me-1"></i>+62 21 555 1234
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope-fill"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h5>Email</h5>
+                                <p>Kirim pertanyaan atau keluhan Anda melalui email</p>
+                                <a href="mailto:info@sportivo.com" class="contact-link">
+                                    <i class="bi bi-envelope me-1"></i>info@sportivo.com
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- WhatsApp -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-whatsapp"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h5>WhatsApp</h5>
+                                <p>Chat langsung dengan customer service kami</p>
+                                <a href="https://wa.me/6281234567890" class="contact-link" target="_blank">
+                                    <i class="bi bi-whatsapp me-1"></i>+62 812 3456 7890
+                                </a>
+                            </div>
+                        </div>
+                        
+                       
+               
+                        
+                        
+            
+          
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h5><i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo</h5>
+                    <p class="mb-0">Perlengkapan Olahraga Terlengkap & Terpercaya</p>
+                    <p class="small mt-2">Buka setiap hari • Customer Service 24/7</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">&copy; 2025 Sportivo. Semua hak dilindungi.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Fungsi sederhana untuk menampilkan pesan kontak
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animasi untuk item kontak
+            const contactItems = document.querySelectorAll('.contact-item');
+            contactItems.forEach((item, index) => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    item.style.transition = 'all 0.5s ease';
+                    item.style.opacity = '1';
+                    item.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+            
+            // Fungsi untuk klik nomor telepon
+            const phoneLinks = document.querySelectorAll('a[href^="tel:"]');
+            phoneLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const phoneNumber = this.textContent.trim();
+                    alert(`Menghubungi: ${phoneNumber}`);
+                });
+            });
+            
+            // Fungsi untuk klik email
+            const emailLinks = document.querySelectorAll('a[href^="mailto:"]');
+            emailLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const email = this.textContent.trim();
+                    alert(`Membuka email untuk: ${email}`);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

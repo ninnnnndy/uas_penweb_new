@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semua Produk - Sportivo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+       .navbar {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    box-shadow: 0 4px 12px rgba(106, 17, 203, 0.3);
+    padding: 1rem 0;
+    border-bottom: none;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+}
+
+.navbar-brand i {
+    color: #ffd700;
+    font-size: 1.8rem;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    margin: 0 0.3rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+    color: white !important;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.nav-link.active {
+    color: white !important;
+    background: rgba(255, 215, 0, 0.2);
+    border: 1px solid rgba(255, 215, 0, 0.5);
+}
+
+.nav-link i {
+    margin-right: 0.4rem;
+}
+
+/* Badge Keranjang */
+.nav-link .badge {
+    background: #ff4757;
+    font-size: 0.7rem;
+    padding: 0.25em 0.6em;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    background: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(106, 17, 203, 0.15);
+    padding: 0.5rem 0;
+}
+
+.dropdown-item {
+    color: #6a11cb;
+    padding: 0.6rem 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background: rgba(106, 17, 203, 0.1);
+    color: #6a11cb;
+    padding-left: 1.8rem;
+}
+
+.dropdown-item i {
+    color: #6a11cb;
+    margin-right: 0.8rem;
+}
+
+.dropdown-divider {
+    margin: 0.5rem 1rem;
+    opacity: 0.2;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background: rgba(106, 17, 203, 0.95);
+        border-radius: 8px;
+        padding: 1rem;
+        margin-top: 1rem;
+    }
+    
+    .nav-link {
+        text-align: center;
+        margin: 0.3rem 0;
+    }
+    
+    .dropdown-menu {
+        background: white;
+        text-align: center;
+        margin: 0.5rem auto;
+        width: 80%;
+    }
+}
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="homepage.html">
+                <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="homepage.html">
+                            <i class="bi bi-house-door me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-percent me-1"></i>Promo
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="#">
+                            <i class="bi bi-cart3 me-1"></i>Keranjang
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                0
+                                <span class="visually-hidden">items in cart</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-telephone me-1"></i>Kontak
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-info-circle me-1"></i>Informasi
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" id="produkpage" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="bi bi-grid-3x3-gap me-1"></i>Produk
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="perlengkapan.html">Perlengkapan Olahraga</a></li>
+                            <li><a class="dropdown-item" href="perlengkapanfitness.html">Perlengkapan Fitness</a></li>
+                            <li><a class="dropdown-item" href="perlengkapanoutdoor.html">Perlengkapan Outdoor</a></li>
+                            <li><a class="dropdown-item" href="perlengkapancamp.html">Perlengkapan Camping</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item active" href="semuaprodukpage.html"><i class="bi bi-grid-3x3 me-2"></i>Semua Produk</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Konten Halaman Semua Produk -->
+    <div class="container my-5">
+        <h1 class="text-center page-title mb-5">Semua Produk Sportivo</h1>
+        
+        <div class="row">
+            <div class="col-md-12">
+                <p class="text-center text-muted mb-4">Temukan berbagai perlengkapan olahraga terbaik di Sportivo</p>
+            </div>
+        </div>
+        
+        <!-- Kategori Produk -->
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card product-card text-center h-100">
+                    <div class="card-body">
+                        <i class="bi bi-bicycle display-4 text-purple mb-3"></i>
+                        <h5 class="card-title">Perlengkapan Olahraga</h5>
+                        <p class="card-text">Raket, bola, sepatu, dan perlengkapan olahraga lainnya.</p>
+                        <a href="perlengkapan.html" class="btn btn-purple">Lihat Produk</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="card product-card text-center h-100">
+                    <div class="card-body">
+                        <i class="bi bi-activity display-4 text-purple mb-3"></i>
+                        <h5 class="card-title">Perlengkapan Fitness</h5>
+                        <p class="card-text">Dumbell, matras, alat gym, dan perlengkapan fitness.</p>
+                        <a href="perlengkapanfitness.html" class="btn btn-purple">Lihat Produk</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="card product-card text-center h-100">
+                    <div class="card-body">
+                        <i class="bi bi-tree display-4 text-purple mb-3"></i>
+                        <h5 class="card-title">Perlengkapan Outdoor</h5>
+                        <p class="card-text">Perlengkapan hiking, tracking, dan kegiatan outdoor.</p>
+                        <a href="perlengkapanoutdoor.html" class="btn btn-purple">Lihat Produk</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="card product-card text-center h-100">
+                    <div class="card-body">
+                        <i class="bi bi-fire display-4 text-purple mb-3"></i>
+                        <h5 class="card-title">Perlengkapan Camping</h5>
+                        <p class="card-text">Tenda, sleeping bag, kompor, dan perlengkapan camping.</p>
+                        <a href="perlengkapancamp.html" class="btn btn-purple">Lihat Produk</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

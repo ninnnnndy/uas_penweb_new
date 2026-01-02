@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perlengkapan Olahraga - Sportivo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+       .navbar {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    box-shadow: 0 4px 12px rgba(106, 17, 203, 0.3);
+    padding: 1rem 0;
+    border-bottom: none;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+}
+
+.navbar-brand i {
+    color: #ffd700;
+    font-size: 1.8rem;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    margin: 0 0.3rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+    color: white !important;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.nav-link.active {
+    color: white !important;
+    background: rgba(255, 215, 0, 0.2);
+    border: 1px solid rgba(255, 215, 0, 0.5);
+}
+
+.nav-link i {
+    margin-right: 0.4rem;
+}
+
+/* Badge Keranjang */
+.nav-link .badge {
+    background: #ff4757;
+    font-size: 0.7rem;
+    padding: 0.25em 0.6em;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    background: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(106, 17, 203, 0.15);
+    padding: 0.5rem 0;
+}
+
+.dropdown-item {
+    color: #6a11cb;
+    padding: 0.6rem 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background: rgba(106, 17, 203, 0.1);
+    color: #6a11cb;
+    padding-left: 1.8rem;
+}
+
+.dropdown-item i {
+    color: #6a11cb;
+    margin-right: 0.8rem;
+}
+
+.dropdown-divider {
+    margin: 0.5rem 1rem;
+    opacity: 0.2;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background: rgba(106, 17, 203, 0.95);
+        border-radius: 8px;
+        padding: 1rem;
+        margin-top: 1rem;
+    }
+    
+    .nav-link {
+        text-align: center;
+        margin: 0.3rem 0;
+    }
+    
+    .dropdown-menu {
+        background: white;
+        text-align: center;
+        margin: 0.5rem auto;
+        width: 80%;
+    }
+}
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="homepage.html">
+                <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="homepage.html">
+                            <i class="bi bi-house-door me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="promopage.html">
+                            <i class="bi bi-percent me-1"></i>Promo
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="#">
+                            <i class="bi bi-cart3 me-1"></i>Keranjang
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                0
+                                <span class="visually-hidden">items in cart</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontak.html">
+                            <i class="bi bi-telephone me-1"></i>Kontak
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="informasi.html">
+                            <i class="bi bi-info-circle me-1"></i>Informasi
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" id="produkpage" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="bi bi-grid-3x3-gap me-1"></i>Produk
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="perlengkapan.html">Perlengkapan Olahraga</a></li>
+                            <li><a class="dropdown-item" href="perlengkapanfitness.html">Perlengkapan Fitness</a></li>
+                            <li><a class="dropdown-item" href="perlengkapanoutdoor.html">Perlengkapan Outdoor</a></li>
+                            <li><a class="dropdown-item" href="perlengkapancamp.html">Perlengkapan Camping</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="semuaprodukpage.html"><i class="bi bi-grid-3x3 me-2"></i>Semua Produk</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Produk -->
+    <div class="container my-5">
+        <h1>Perlengkapan Olahraga</h1>
+        
+        <div class="row">
+            <div class="col-md-4">
+                <div class="product-card">
+                    <div class="card" style="width: 100%;">
+                        <img src="https://i.pinimg.com/736x/0c/1a/ce/0c1ace6e85b2c17290c745c223cc2d67.jpg" class="card-img-top" alt="Raket Badminton">
+                        <div class="card-body">
+                            <h5 class="card-title">Raket Badminton</h5>
+                            <p class="card-text">Raket carbon fiber ringan untuk pemain menengah, dengan grip ergonomis dan teknologi vibration dampening.</p>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">Rp 55.000</span>
+                            <span class="badge-stock">Stok: 20</span>
+                        </div>
+                        <div class="p-3">
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+<!-- Produk 2 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <div class="card" style="width: 100%;">
+                        <img src="https://i.pinimg.com/1200x/f2/e4/87/f2e487915638c642db74ae63d269e0d4.jpg" class="card-img-top" alt="Sepatu futsal">
+                        <div class="card-body">
+                            <h5 class="card-title">Sepatu Futsal</h5>
+                            <p class="card-text">Sepatu futsal dengan bantalan kaki yang nyaman, tahan lama, dan cocok untuk bermain di lapangan kera.</p>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">Rp 320.000</span>
+                            <span class="badge-stock">Stok: 15</span>
+                        </div>
+                        <div class="p-3">
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Produk 3 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <div class="card" style="width: 100%;">
+                        <img src="https://i.pinimg.com/736x/56/71/32/567132eacdcce7c19ae8646fbe142ff9.jpg" class="card-img-top" alt="Bola Basket">
+                        <div class="card-body">
+                            <h5 class="card-title">Bola Basket Official</h5>
+                            <p class="card-text">Bola basket standar profesional dengan material kulit sintetis, cocok untuk indoor dan outdoor.</p>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">Rp 100.000</span>
+                            <span class="badge-stock">Stok: 25</span>
+                        </div>
+                        <div class="p-3">
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Produk 4 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <div class="card" style="width: 100%;">
+                        <img src="https://i.pinimg.com/1200x/2b/eb/cf/2bebcf646481a3327494ce2cd190cf2e.jpg" class="card-img-top" alt="Matras Yoga">
+                        <div class="card-body">
+                            <h5 class="card-title">Matras Yoga Anti Slip</h5>
+                            <p class="card-text">Matras yoga tebal dengan permukaan anti slip, mudah dibersihkan dan dilengkapi tas carrier.</p>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">Rp 95.000</span>
+                            <span class="badge-stock">Stok: 30</span>
+                        </div>
+                        <div class="p-3">
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Produk 5 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <div class="card" style="width: 100%;">
+                        <img src="https://i.pinimg.com/1200x/93/5d/d7/935dd79b72c664e8f638aec14c0d3b6c.jpg" class="card-img-top" alt="Tali Skipping">
+                        <div class="card-body">
+                            <h5 class="card-title">Tali Skipping Speed</h5>
+                            <p class="card-text">Tali skipping dengan bearing halus untuk putaran cepat, adjustable length dan grip ergonomis.</p>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">Rp 45.000</span>
+                            <span class="badge-stock">Stok: 40</span>
+                        </div>
+                        <div class="p-3">
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-4">
+                <div class="product-card">
+                    <div class="card" style="width: 100%;">
+                        <img src="https://i.pinimg.com/736x/b6/53/06/b6530648cb3e43f6d98835e25340b3fb.jpg" class="card-img-top" alt="net">
+                        <div class="card-body">
+                            <h5 class="card-title">nett Badminton</h5>
+                            <p class="card-text">Net badminton berkualitas tinggi dengan kawat tahan lama dan desain yang kuat.</p>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">Rp 95.000</span>
+                            <span class="badge-stock">Stok: 30</span>
+                        </div>
+                        <div class="p-3">
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+            
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

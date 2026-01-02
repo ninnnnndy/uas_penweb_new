@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>perlengkapancamp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="perlengkapan.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .navbar {
+        background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+        box-shadow: 0 4px 12px rgba(106, 17, 203, 0.3);
+        padding: 1rem 0;
+        border-bottom: none;
+    }
+
+    .navbar-brand {
+        color: white !important;
+        font-size: 1.8rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        transition: transform 0.3s ease;
+    }
+
+    .navbar-brand:hover {
+        transform: scale(1.05);
+    }
+
+    .navbar-brand i {
+        color: #ffd700;
+        font-size: 1.8rem;
+    }
+
+    .nav-link {
+        color: rgba(255, 255, 255, 0.9) !important;
+        font-weight: 500;
+        padding: 0.5rem 1rem !important;
+        margin: 0 0.3rem;
+        border-radius: 6px;
+        transition: all 0.2s ease;
+    }
+
+    .nav-link:hover {
+        color: white !important;
+        background: rgba(255, 255, 255, 0.15);
+    }
+
+    .nav-link.active {
+        color: white !important;
+        background: rgba(255, 215, 0, 0.2);
+        border: 1px solid rgba(255, 215, 0, 0.5);
+    }
+
+    .nav-link i {
+        margin-right: 0.4rem;
+    }
+
+    /* Badge Keranjang */
+    .nav-link .badge {
+        background: #ff4757;
+        font-size: 0.7rem;
+        padding: 0.25em 0.6em;
+    }
+
+    /* Dropdown Menu */
+    .dropdown-menu {
+        background: white;
+        border: none;
+        border-radius: 8px;
+        box-shadow: 0 8px 20px rgba(106, 17, 203, 0.15);
+        padding: 0.5rem 0;
+    }
+
+    .dropdown-item {
+        color: #6a11cb;
+        padding: 0.6rem 1.5rem;
+        transition: all 0.2s ease;
+    }
+
+    .dropdown-item:hover {
+        background: rgba(106, 17, 203, 0.1);
+        color: #6a11cb;
+        padding-left: 1.8rem;
+    }
+
+    .dropdown-item i {
+        color: #6a11cb;
+        margin-right: 0.8rem;
+    }
+
+    .dropdown-divider {
+        margin: 0.5rem 1rem;
+        opacity: 0.2;
+    }
+
+    /* Responsive */
+    @media (max-width: 991.98px) {
+        .navbar-collapse {
+            background: rgba(106, 17, 203, 0.95);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 1rem;
+        }
+
+        .nav-link {
+            text-align: center;
+            margin: 0.3rem 0;
+        }
+
+        .dropdown-menu {
+            background: white;
+            text-align: center;
+            margin: 0.5rem auto;
+            width: 80%;
+        }
+    }
+</style>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="homepage.html">
+            <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="homepage.html">
+                        <i class="bi bi-house-door me-1"></i>Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="promopage.html">
+                        <i class="bi bi-percent me-1"></i>Promo
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link position-relative" href="keranjang.html">
+                        <i class="bi bi-cart3 me-1"></i>Keranjang
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            0
+                            <span class="visually-hidden">items in cart</span>
+                        </span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kontak.html">
+                        <i class="bi bi-telephone me-1"></i>Kontak
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="informasi.html">
+                        <i class="bi bi-info-circle me-1"></i>Informasi
+                    </a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" id="produkpage" href="#" role="button"
+                        data-bs-toggle="dropdown">
+                        <i class="bi bi-grid-3x3-gap me-1"></i>Produk
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item active" href="perlengkapan.html">Perlengkapan Olahraga</a></li>
+                        <li><a class="dropdown-item" href="perlengkapanfitness.html">Perlengkapan Fitness</a></li>
+                        <li><a class="dropdown-item" href="perlengkapanoutdoor.html">Perlengkapan Outdoor</a></li>
+                        <li><a class="dropdown-item" href="perlengkapancamp.html">Perlengkapan Camping</a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="#"><i class="bi bi-grid-3x3 me-2"></i>Semua Produk</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Produk -->
+<div class="container my-5">
+    <h1>Perlengkapan Fitness</h1>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card" style="width: 100%;">
+                    <img src="https://i.pinimg.com/1200x/7b/6d/6f/7b6d6fa3b0c2e9c52b4b845f7c6fb250.jpg"
+                        class="card-img-top" alt="HYDRO PACK ">
+                    <div class="card-body">
+                        <h5 class="card-title">HYDRO PACK</h5>
+                        <p class="card-text">HYDRO PACK USWE RANGER 3 BLACK ORIGINAL TAS HYDRO USWE RANGER 3 ORIGINAL
+                        </p>
+                    </div>
+                    <div class="product-price">
+                        <span class="price">Rp100.000</span>
+                        <span class="badge-stock">Stok: 29</span>
+                    </div>
+                    <div class="p-3">
+                        <button class="btn-add-cart">
+                            <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card" style="width: 100%;">
+                    <img src="https://down-id.img.susercontent.com/file/22d2a4f6ef11f9baae200b9c447a4fb5@resize_w900_nl.webp"
+                        class="card-img-top" alt="TREKKING POLE ">
+                    <div class="card-body">
+                        <h5 class="card-title">TREKKING POLE </h5>
+                        <p class="card-text">TREKKING POLE NATUREHIKE PRIA NH17D001-2 135CM TRACKING POLE TONGKAT GUNUNG
+                            COD TREKKING POLE MENDAKI</p>
+                    </div>
+                    <div class="product-price">
+                        <span class="price">Rp75.000</span>
+                        <span class="badge-stock">Stok: 40</span>
+                    </div>
+                    <div class="p-3">
+                        <button class="btn-add-cart">
+                            <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card" style="width: 100%;">
+                    <img src="https://i.pinimg.com/736x/89/0a/5c/890a5cfbcf6b473e163a103caa13d909.jpg"
+                        class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Kompor portable Camping</h5>
+                        <p class="card-text">Kompor Gas Lipat Portabel Camping Stove Stainless Steel Dengan Pelindung
+                            Api 14.5cm</p>
+                    </div>
+                    <div class="product-price">
+                        <span class="price">Rp 900.000</span>
+                        <span class="badge-stock">Stok: 25</span>
+                    </div>
+                    <div class="p-3">
+                        <button class="btn-add-cart">
+                            <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Produk 4 -->
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card" style="width: 100%;">
+                    <img src="https://i.pinimg.com/1200x/eb/c3/88/ebc3880d62fa704c46ff1f00dfa03240.jpg"
+                        class="card-img-top" alt=" ">
+                    <div class="card-body">
+                        <h5 class="card-title">Tenda Camping</h5>
+                        <p class="card-text">Tenda keluarga dengan tampilan modern ini melindungi Anda dari unsur-unsur
+                            dan menawarkan tempat yang nyaman untuk berpetualang di mana saja. Desain Tahan Air Serba
+                            Lengkap: Tenda berkemah ini, terbuat dari poliester dengan lapisan PU, tahan air dan tahan
+                            angin. Jahitan yang direkatkan secara efektif mencegah infiltrasi air hujan, sedangkan
+                            groundsheet yang kokoh membantu menjaga interior tetap kering dan nyaman. Sistem pelepasan
+                            cepat: siapkan tendanya</p>
+                    </div>
+                    <div class="product-price">
+                        <span class="price">Rp 150.000</span>
+                        <span class="badge-stock">Stok: 30</span>
+                    </div>
+                    <div class="p-3">
+                        <button class="btn-add-cart">
+                            <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Produk 5 -->
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card" style="width: 100%;">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0n-mbeufdwmflzy1e.webp"
+                        class="card-img-top" alt="carrier">
+                    <div class="card-body">
+                        <h5 class="card-title">Tas Carrier 45 Liter Tas Gunung </h5>
+                        <p class="card-text">
+                         tas ransel hiking tas carrier 45L,bahan cordura,jaitan bartek kuatukuran, 65 x 30 x 25   
+                        </p>
+                    </div>
+                    <div class="product-price">
+                        <span class="price">Rp 1000.000</span>
+                        <span class="badge-stock">Stok: 40</span>
+                    </div>
+                    <div class="p-3">
+                        <button class="btn-add-cart">
+                            <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card" style="width: 100%;">
+                    <img src="https://i.pinimg.com/1200x/85/a1/df/85a1df7e1e6d38d458ae5692c3289c40.jpg"
+                        class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">senter camp multi Fungsi</h5>
+                        <p class="card-text">[Indikator Baterai] Saat Anda berada dalam kegelapan, tidak ada yang lebih
+                            mengkhawatirkan daripada senter yang tiba-tiba kehabisan baterai. Senter memiliki indikator
+                            baterai bening yang menunjukkan sisa daya dalam empat tingkat. Ini memastikan bahwa Anda
+                            tidak akan kehabisan baterai pada saat-saat krusial. [Kemampuan Beban Terbalik] Senter ini
+                            dilengkapi dengan kemampuan pengisian daya terbalik, memungkinkan Anda mengisi daya ponsel
+                            jika terjadi keadaan darurat.</p>
+                    </div>
+                    <div class="product-price">
+                        <span class="price">Rp 200.000</span>
+                        <span class="badge-stock">Stok: 30</span>
+                    </div>
+                    <div class="p-3">
+                        <button class="btn-add-cart">
+                            <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="src/js/script.js"></script>
+</body>
+
+</html>
