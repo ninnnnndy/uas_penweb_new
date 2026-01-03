@@ -1,130 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perlengkapan Olahraga - Sportivo</title>
+    <title>Perlengkapan Outdoor - Sportivo</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="perlengkapan.css">
-    <link rel="stylesheet" href="style.css">
-    <style>
-    .navbar {
-    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
-    box-shadow: 0 4px 12px rgba(106, 17, 203, 0.3);
-    padding: 1rem 0;
-    border-bottom: none;
-}
-
-.navbar-brand {
-    color: white !important;
-    font-size: 1.8rem;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    transition: transform 0.3s ease;
-}
-
-.navbar-brand:hover {
-    transform: scale(1.05);
-}
-
-.navbar-brand i {
-    color: #ffd700;
-    font-size: 1.8rem;
-}
-
-.nav-link {
-    color: rgba(255, 255, 255, 0.9) !important;
-    font-weight: 500;
-    padding: 0.5rem 1rem !important;
-    margin: 0 0.3rem;
-    border-radius: 6px;
-    transition: all 0.2s ease;
-}
-
-.nav-link:hover {
-    color: white !important;
-    background: rgba(255, 255, 255, 0.15);
-}
-
-.nav-link.active {
-    color: white !important;
-    background: rgba(255, 215, 0, 0.2);
-    border: 1px solid rgba(255, 215, 0, 0.5);
-}
-
-.nav-link i {
-    margin-right: 0.4rem;
-}
-
-/* Badge Keranjang */
-.nav-link .badge {
-    background: #ff4757;
-    font-size: 0.7rem;
-    padding: 0.25em 0.6em;
-}
-
-/* Dropdown Menu */
-.dropdown-menu {
-    background: white;
-    border: none;
-    border-radius: 8px;
-    box-shadow: 0 8px 20px rgba(106, 17, 203, 0.15);
-    padding: 0.5rem 0;
-}
-
-.dropdown-item {
-    color: #6a11cb;
-    padding: 0.6rem 1.5rem;
-    transition: all 0.2s ease;
-}
-
-.dropdown-item:hover {
-    background: rgba(106, 17, 203, 0.1);
-    color: #6a11cb;
-    padding-left: 1.8rem;
-}
-
-.dropdown-item i {
-    color: #6a11cb;
-    margin-right: 0.8rem;
-}
-
-.dropdown-divider {
-    margin: 0.5rem 1rem;
-    opacity: 0.2;
-}
-
-/* Responsive */
-@media (max-width: 991.98px) {
-    .navbar-collapse {
-        background: rgba(106, 17, 203, 0.95);
-        border-radius: 8px;
-        padding: 1rem;
-        margin-top: 1rem;
-    }
-    
-    .nav-link {
-        text-align: center;
-        margin: 0.3rem 0;
-    }
-    
-    .dropdown-menu {
-        background: white;
-        text-align: center;
-        margin: 0.5rem auto;
-        width: 80%;
-    }
-}
-    </style>
+    <link rel="stylesheet" href="src/css/style.css">
 </head>
-
 <body>
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
         <div class="container">
-            <a class="navbar-brand fw-bold fs-4" href="homepage.html">
+            <a class="navbar-brand fw-bold fs-4" href="index.html">
                 <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo
             </a>
 
@@ -135,7 +23,7 @@
             <div class="collapse navbar-collapse" id="navbarContent">
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="nav-link" href="homepage.html">
+                        <a class="nav-link" href="index.html">
                             <i class="bi bi-house-door me-1"></i>Home
                         </a>
                     </li>
@@ -147,9 +35,8 @@
                     <li class="nav-item">
                         <a class="nav-link position-relative" href="keranjang.html">
                             <i class="bi bi-cart3 me-1"></i>Keranjang
-                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            <span id="cartBadge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
                                 0
-                                <span class="visually-hidden">items in cart</span>
                             </span>
                         </a>
                     </li>
@@ -164,13 +51,13 @@
                         </a>
                     </li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" id="produkpage" href="#" role="button" data-bs-toggle="dropdown">
+                        <a class="nav-link dropdown-toggle active" id="produkpage" href="#" role="button" data-bs-toggle="dropdown">
                             <i class="bi bi-grid-3x3-gap me-1"></i>Produk
                         </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="perlengkapan.html">Perlengkapan Olahraga</a></li>
                             <li><a class="dropdown-item" href="perlengkapanfitness.html">Perlengkapan Fitness</a></li>
-                            <li><a class="dropdown-item" href="perlengkapanoutdoor.html">Perlengkapan Outdoor</a></li>
+                            <li><a class="dropdown-item active" href="perlengkapanoutdoor.html">Perlengkapan Outdoor</a></li>
                             <li><a class="dropdown-item" href="perlengkapancamp.html">Perlengkapan Camping</a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item" href="semuaprodukpage.html"><i class="bi bi-grid-3x3 me-2"></i>Semua Produk</a></li>
@@ -180,22 +67,24 @@
             </div>
         </div>
     </nav>
-<!-- Produk -->
+
+    <!-- Produk Outdoor -->
     <div class="container my-5">
-        <h1>Perlengkapan Fitness</h1>
+        <h1 class="page-title">Perlengkapan Outdoor</h1>
         
         <div class="row">
+            <!-- Produk 1 -->
             <div class="col-md-4">
                 <div class="product-card">
-                    <div class="card" style="width: 100%;">
-                        <img src="https://i.pinimg.com/736x/a2/dc/6f/a2dc6f558fa877b4be1bdc1cef151031.jpg" class="card-img-top" alt="Raket Badminton">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/3e/b2/b7/3eb2b70d175f165cb31a09c4f4dc6992.jpg" class="card-img-top" alt="Sepatu Gunung">
                         <div class="card-body">
-                            <h5 class="card-title">Dumbbell</h5>
-                            <p class="card-text">Dumbbell besi dengan berat 5kg, cocok untuk latihan kekuatan dan toning otot.</p>
+                            <h5 class="card-title">Sepatu Gunung Waterproof</h5>
+                            <p class="card-text">Sepatu hiking waterproof dengan sol anti slip, desain nyaman. Cocok untuk pendakian dan jalan alam.</p>
                         </div>
                         <div class="product-price">
-                            <span class="price">Rp80.000</span>
-                            <span class="badge-stock">Stok: 20</span>
+                            <span class="price">Rp 875.000</span>
+                            <span class="badge-stock">Stok: 25</span>
                         </div>
                         <div class="p-3">
                             <button class="btn-add-cart">
@@ -206,18 +95,18 @@
                 </div>
             </div>
             
-<!-- Produk 2 -->
+            <!-- Produk 2 -->
             <div class="col-md-4">
                 <div class="product-card">
-                    <div class="card" style="width: 100%;">
-                        <img src="https://i.pinimg.com/1200x/12/82/7e/12827e91de4a5f56583586e3d2e34275.jpg" class="card-img-top" alt="Treadmill">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/ed/14/54/ed145440a194f4388ed0daeefce0bcae.jpg" class="card-img-top" alt="Tas Hiking">
                         <div class="card-body">
-                            <h5 class="card-title">Treadmill </h5>
-                            <p class="card-text">Treadmill elektrik dengan kecepatan hingga 20 km/jam, dilengkapi layar LCD dan fitur pelatihan.</p>
+                            <h5 class="card-title">Tas Hiking 45L</h5>
+                            <p class="card-text">Tas hiking nyaman dengan desain ergonomis, material tahan air, dan banyak kompartemen.</p>
                         </div>
                         <div class="product-price">
-                            <span class="price">Rp 2.500.000</span>
-                            <span class="badge-stock">Stok: 15</span>
+                            <span class="price">Rp 760.000</span>
+                            <span class="badge-stock">Stok: 18</span>
                         </div>
                         <div class="p-3">
                             <button class="btn-add-cart">
@@ -231,15 +120,15 @@
             <!-- Produk 3 -->
             <div class="col-md-4">
                 <div class="product-card">
-                    <div class="card" style="width: 100%;">
-                        <img src="https://i.pinimg.com/1200x/d9/1d/70/d91d70f6081ade330b4fa767d0c90dfb.jpg" class="card-img-top" alt="">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/1200x/af/53/c1/af53c145c0fb2ca3309b2631b7aa7b7d.jpg" class="card-img-top" alt="Celana Cargo">
                         <div class="card-body">
-                            <h5 class="card-title">Bola Basket Official</h5>
-                            <p class="card-text">Bola basket standar profesional dengan material kulit sintetis, cocok untuk indoor dan outdoor.</p>
+                            <h5 class="card-title">Celana Cargo Adventure</h5>
+                            <p class="card-text">Celana cargo nyaman dan tangguh untuk kegiatan outdoor, banyak kantong, material cepat kering.</p>
                         </div>
                         <div class="product-price">
-                            <span class="price">Rp 100.000</span>
-                            <span class="badge-stock">Stok: 25</span>
+                            <span class="price">Rp 319.000</span>
+                            <span class="badge-stock">Stok: 35</span>
                         </div>
                         <div class="p-3">
                             <button class="btn-add-cart">
@@ -253,15 +142,15 @@
             <!-- Produk 4 -->
             <div class="col-md-4">
                 <div class="product-card">
-                    <div class="card" style="width: 100%;">
-                        <img src="https://i.pinimg.com/1200x/2b/eb/cf/2bebcf646481a3327494ce2cd190cf2e.jpg" class="card-img-top" alt="Matras Yoga">
+                    <div class="card">
+                        <img src="https://i.pinimg.com/1200x/7b/6d/6f/7b6d6fa3b0c2e9c52b4b845f7c6fb250.jpg" class="card-img-top" alt="Hydro Pack">
                         <div class="card-body">
-                            <h5 class="card-title">Matras Yoga Anti Slip</h5>
-                            <p class="card-text">Matras yoga tebal dengan permukaan anti slip, mudah dibersihkan dan dilengkapi tas carrier.</p>
+                            <h5 class="card-title">Hydro Pack USWE</h5>
+                            <p class="card-text">HYDRO PACK USWE RANGER 3 BLACK ORIGINAL TAS HYDRO USWE RANGER 3 ORIGINAL.</p>
                         </div>
                         <div class="product-price">
-                            <span class="price">Rp 95.000</span>
-                            <span class="badge-stock">Stok: 30</span>
+                            <span class="price">Rp 100.000</span>
+                            <span class="badge-stock">Stok: 29</span>
                         </div>
                         <div class="p-3">
                             <button class="btn-add-cart">
@@ -275,14 +164,14 @@
             <!-- Produk 5 -->
             <div class="col-md-4">
                 <div class="product-card">
-                    <div class="card" style="width: 100%;">
-                        <img src="https://i.pinimg.com/1200x/93/5d/d7/935dd79b72c664e8f638aec14c0d3b6c.jpg" class="card-img-top" alt="Tali Skipping">
+                    <div class="card">
+                        <img src="https://down-id.img.susercontent.com/file/22d2a4f6ef11f9baae200b9c447a4fb5@resize_w900_nl.webp" class="card-img-top" alt="Trekking Pole">
                         <div class="card-body">
-                            <h5 class="card-title">Tali Skipping Speed</h5>
-                            <p class="card-text">Tali skipping dengan bearing halus untuk putaran cepat, adjustable length dan grip ergonomis.</p>
+                            <h5 class="card-title">Trekking Pole Naturehike</h5>
+                            <p class="card-text">TREKKING POLE NATUREHIKE PRIA NH17D001-2 135CM TRACKING POLE TONGKAT GUNUNG.</p>
                         </div>
                         <div class="product-price">
-                            <span class="price">Rp 45.000</span>
+                            <span class="price">Rp 75.000</span>
                             <span class="badge-stock">Stok: 40</span>
                         </div>
                         <div class="p-3">
@@ -293,17 +182,19 @@
                     </div>
                 </div>
             </div>
-             <div class="col-md-4">
+            
+            <!-- Produk 6 -->
+            <div class="col-md-4">
                 <div class="product-card">
-                    <div class="card" style="width: 100%;">
-                        <img src="https://i.pinimg.com/736x/b6/53/06/b6530648cb3e43f6d98835e25340b3fb.jpg" class="card-img-top" alt="net">
+                    <div class="card">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0n-mbeufdwmflzy1e.webp" class="card-img-top" alt="Tas Carrier">
                         <div class="card-body">
-                            <h5 class="card-title">nett Badminton</h5>
-                            <p class="card-text">Net badminton berkualitas tinggi dengan kawat tahan lama dan desain yang kuat.</p>
+                            <h5 class="card-title">Tas Carrier 45 Liter</h5>
+                            <p class="card-text">Tas ransel hiking tas carrier 45L, bahan cordura, jaitan bartek kuat ukuran 65 x 30 x 25.</p>
                         </div>
                         <div class="product-price">
-                            <span class="price">Rp 95.000</span>
-                            <span class="badge-stock">Stok: 30</span>
+                            <span class="price">Rp 1.000.000</span>
+                            <span class="badge-stock">Stok: 22</span>
                         </div>
                         <div class="p-3">
                             <button class="btn-add-cart">
@@ -315,12 +206,33 @@
             </div>
         </div>
     </div>
-            
 
-
-
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h5 class="mb-3">
+                        <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo
+                    </h5>
+                    <p class="mb-0 small">Toko perlengkapan olahraga terpercaya sejak 2010</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex justify-content-md-end gap-3">
+                        <a href="index.html" class="text-white text-decoration-none">Home</a>
+                        <a href="promopage.html" class="text-white text-decoration-none">Promo</a>
+                        <a href="kontak.html" class="text-white text-decoration-none">Kontak</a>
+                        <a href="informasi.html" class="text-white text-decoration-none">Informasi</a>
+                    </div>
+                    <p class="mt-3 mb-0 small">
+                        &copy; 2025 Sportivo. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="src/js/script.js"></script>
 </body>
-
 </html>
