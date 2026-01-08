@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
     <link rel="stylesheet" href="src/css/style.css">
 </head>
+
 <body>
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
@@ -35,7 +37,8 @@
                     <li class="nav-item">
                         <a class="nav-link position-relative" href="keranjang.html">
                             <i class="bi bi-cart3 me-1"></i>Keranjang
-                            <span id="cartBadge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            <span id="cartBadge"
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
                                 0
                             </span>
                         </a>
@@ -51,17 +54,27 @@
                         </a>
                     </li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle active" id="produkpage" href="#" role="button" data-bs-toggle="dropdown">
+                        <a class="nav-link dropdown-toggle active" id="produkpage" href="#" role="button"
+                            data-bs-toggle="dropdown">
                             <i class="bi bi-grid-3x3-gap me-1"></i>Produk
                         </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="perlengkapan.html">Perlengkapan Olahraga</a></li>
                             <li><a class="dropdown-item" href="perlengkapanfitness.html">Perlengkapan Fitness</a></li>
                             <li><a class="dropdown-item" href="perlengkapanoutdoor.html">Perlengkapan Outdoor</a></li>
-                            <li><a class="dropdown-item active" href="perlengkapancamp.html">Perlengkapan Camping</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="semuaprodukpage.html"><i class="bi bi-grid-3x3 me-2"></i>Semua Produk</a></li>
+                            <li><a class="dropdown-item active" href="perlengkapancamp.html">Perlengkapan Camping</a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="semuaprodukpage.html"><i
+                                        class="bi bi-grid-3x3 me-2"></i>Semua Produk</a></li>
                         </ul>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-light" id="themeToggle">
+                            <i class="bi bi-moon-fill me-1"></i> Mode Gelap
+                        </button>
                     </li>
                 </ul>
             </div>
@@ -71,16 +84,18 @@
     <!-- Produk Camping -->
     <div class="container my-5">
         <h1 class="page-title">Perlengkapan Camping</h1>
-        
+
         <div class="row">
             <!-- Produk 1 -->
             <div class="col-md-4">
                 <div class="product-card">
                     <div class="card">
-                        <img src="https://i.pinimg.com/1200x/eb/c3/88/ebc3880d62fa704c46ff1f00dfa03240.jpg" class="card-img-top" alt="Tenda Camping">
+                        <img src="https://i.pinimg.com/1200x/eb/c3/88/ebc3880d62fa704c46ff1f00dfa03240.jpg"
+                            class="card-img-top" alt="Tenda Camping">
                         <div class="card-body">
                             <h5 class="card-title">Tenda Camping Family 4 Orang</h5>
-                            <p class="card-text">Tenda keluarga dengan tampilan modern, tahan air dan tahan angin, groundsheet kokoh, sistem pelepasan cepat.</p>
+                            <p class="card-text">Tenda keluarga dengan tampilan modern, tahan air dan tahan angin,
+                                groundsheet kokoh, sistem pelepasan cepat.</p>
                         </div>
                         <div class="product-price">
                             <span class="price">Rp 1.500.000</span>
@@ -94,15 +109,17 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- Produk 2 -->
             <div class="col-md-4">
                 <div class="product-card">
                     <div class="card">
-                        <img src="https://i.pinimg.com/736x/89/0a/5c/890a5cfbcf6b473e163a103caa13d909.jpg" class="card-img-top" alt="Kompor Portable">
+                        <img src="https://i.pinimg.com/736x/89/0a/5c/890a5cfbcf6b473e163a103caa13d909.jpg"
+                            class="card-img-top" alt="Kompor Portable">
                         <div class="card-body">
                             <h5 class="card-title">Kompor Portable Camping</h5>
-                            <p class="card-text">Kompor gas lipat portabel stainless steel dengan pelindung api 14.5cm, mudah dibawa dan praktis.</p>
+                            <p class="card-text">Kompor gas lipat portabel stainless steel dengan pelindung api 14.5cm,
+                                mudah dibawa dan praktis.</p>
                         </div>
                         <div class="product-price">
                             <span class="price">Rp 900.000</span>
@@ -116,15 +133,17 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- Produk 3 -->
             <div class="col-md-4">
                 <div class="product-card">
                     <div class="card">
-                        <img src="https://i.pinimg.com/1200x/85/a1/df/85a1df7e1e6d38d458ae5692c3289c40.jpg" class="card-img-top" alt="Senter Camp">
+                        <img src="https://i.pinimg.com/1200x/85/a1/df/85a1df7e1e6d38d458ae5692c3289c40.jpg"
+                            class="card-img-top" alt="Senter Camp">
                         <div class="card-body">
                             <h5 class="card-title">Senter Camp Multi Fungsi</h5>
-                            <p class="card-text">Senter dengan indikator baterai, kemampuan pengisian daya terbalik, tahan air, dan berbagai mode pencahayaan.</p>
+                            <p class="card-text">Senter dengan indikator baterai, kemampuan pengisian daya terbalik,
+                                tahan air, dan berbagai mode pencahayaan.</p>
                         </div>
                         <div class="product-price">
                             <span class="price">Rp 200.000</span>
@@ -138,15 +157,17 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- Produk 4 -->
             <div class="col-md-4">
                 <div class="product-card">
                     <div class="card">
-                        <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0n-mbeufdwmflzy1e.webp" class="card-img-top" alt="Sleeping Bag">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0n-mbeufdwmflzy1e.webp"
+                            class="card-img-top" alt="Sleeping Bag">
                         <div class="card-body">
                             <h5 class="card-title">Sleeping Bag Comfort -10°C</h5>
-                            <p class="card-text">Sleeping bag tahan suhu dingin hingga -10°C, bahan water resistant, ringan dan mudah dibawa.</p>
+                            <p class="card-text">Sleeping bag tahan suhu dingin hingga -10°C, bahan water resistant,
+                                ringan dan mudah dibawa.</p>
                         </div>
                         <div class="product-price">
                             <span class="price">Rp 450.000</span>
@@ -160,15 +181,17 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- Produk 5 -->
             <div class="col-md-4">
                 <div class="product-card">
                     <div class="card">
-                        <img src="https://i.pinimg.com/1200x/7b/6d/6f/7b6d6fa3b0c2e9c52b4b845f7c6fb250.jpg" class="card-img-top" alt="Matras Camping">
+                        <img src="https://i.pinimg.com/1200x/7b/6d/6f/7b6d6fa3b0c2e9c52b4b845f7c6fb250.jpg"
+                            class="card-img-top" alt="Matras Camping">
                         <div class="card-body">
                             <h5 class="card-title">Matras Camping Inflatable</h5>
-                            <p class="card-text">Matras camping tiup dengan bahan PVC tahan air, tebal 5cm, nyaman untuk tidur di alam terbuka.</p>
+                            <p class="card-text">Matras camping tiup dengan bahan PVC tahan air, tebal 5cm, nyaman untuk
+                                tidur di alam terbuka.</p>
                         </div>
                         <div class="product-price">
                             <span class="price">Rp 350.000</span>
@@ -182,15 +205,17 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- Produk 6 -->
             <div class="col-md-4">
                 <div class="product-card">
                     <div class="card">
-                        <img src="https://down-id.img.susercontent.com/file/22d2a4f6ef11f9baae200b9c447a4fb5@resize_w900_nl.webp" class="card-img-top" alt="Nesting Cookware">
+                        <img src="https://down-id.img.susercontent.com/file/22d2a4f6ef11f9baae200b9c447a4fb5@resize_w900_nl.webp"
+                            class="card-img-top" alt="Nesting Cookware">
                         <div class="card-body">
                             <h5 class="card-title">Nesting Cookware Set</h5>
-                            <p class="card-text">Set peralatan masak nesting aluminium, terdiri dari panci, wajan, dan cangkir yang bisa disusun rapi.</p>
+                            <p class="card-text">Set peralatan masak nesting aluminium, terdiri dari panci, wajan, dan
+                                cangkir yang bisa disusun rapi.</p>
                         </div>
                         <div class="product-price">
                             <span class="price">Rp 280.000</span>
@@ -234,5 +259,34 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="src/js/script.js"></script>
+    <script>
+        document.getElementById('themeToggle').addEventListener('click', function () {
+            const html = document.documentElement;
+            const isDark = html.getAttribute('data-theme') === 'dark';
+
+            if (isDark) {
+                html.removeAttribute('data-theme');
+                this.innerHTML = '<i class="bi bi-moon-fill me-1"></i> Mode Gelap';
+                localStorage.setItem('theme', 'light');
+            } else {
+                html.setAttribute('data-theme', 'dark');
+                this.innerHTML = '<i class="bi bi-sun-fill me-1"></i> Mode Terang';
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const savedTheme = localStorage.getItem('theme');
+            const themeToggle = document.getElementById('themeToggle');
+
+            if (savedTheme === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                if (themeToggle) {
+                    themeToggle.innerHTML = '<i class="bi bi-sun-fill me-1"></i> Mode Terang';
+                }
+            }
+        });
+    </script>
 </body>
+
 </html>

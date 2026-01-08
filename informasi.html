@@ -1,389 +1,389 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Informasi - Sportivo</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
-    />
-    <link rel="stylesheet" href="src/css/style.css" />
-  </head>
-  <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
-      <div class="container">
-        <a class="navbar-brand fw-bold fs-4" href="index.html">
-          <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo
-        </a>
 
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarContent"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informasi - Sportivo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="src/css/style.css" />
+</head>
 
-        <div class="collapse navbar-collapse" id="navbarContent">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link" href="index.html">
-                <i class="bi bi-house-door me-1"></i>Home
-              </a>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html">
+        <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">
+              <i class="bi bi-house-door me-1"></i>Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="promopage.html">
+              <i class="bi bi-percent me-1"></i>Promo
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link position-relative" href="keranjang.html">
+              <i class="bi bi-cart3 me-1"></i>Keranjang
+              <span id="cartBadge"
+                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                0
+              </span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="kontak.html">
+              <i class="bi bi-telephone me-1"></i>Kontak
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="informasi.html">
+              <i class="bi bi-info-circle me-1"></i>Informasi
+            </a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" id="produkpage" href="#" role="button" data-bs-toggle="dropdown">
+              <i class="bi bi-grid-3x3-gap me-1"></i>Produk
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" href="perlengkapan.html">Perlengkapan Olahraga</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="perlengkapanfitness.html">Perlengkapan Fitness</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="perlengkapanoutdoor.html">Perlengkapan Outdoor</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="perlengkapancamp.html">Perlengkapan Camping</a>
+              </li>
+              <li>
+                <hr class="dropdown-divider" />
+              </li>
+              <li>
+                <a class="dropdown-item" href="semuaprodukpage.html"><i class="bi bi-grid-3x3 me-2"></i>Semua Produk</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <button class="btn btn-outline-light" id="themeToggle">
+              <i class="bi bi-moon-fill me-1"></i> Mode Gelap
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h1 class="display-5 fw-bold mb-3">Tentang Sportivo</h1>
+          <p class="lead mb-4">
+            Lebih dari 10 tahun menyediakan perlengkapan olahraga terbaik
+            dengan kualitas premium dan harga terjangkau untuk mendukung gaya
+            hidup aktif masyarakat Indonesia.
+          </p>
+          <div class="d-flex gap-3">
+            <a href="semuaprodukpage.html" class="btn btn-warning">
+              <i class="bi bi-bag me-2"></i>Belanja Sekarang
+            </a>
+            <a href="kontak.html" class="btn btn-outline-light">
+              <i class="bi bi-chat-left-text me-2"></i>Hubungi Kami
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center">
+          <i class="bi bi-lightning-charge-fill display-1 text-warning"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container my-5">
+    <!-- Stats Section -->
+    <div class="row mb-5">
+      <div class="col-12 text-center mb-4">
+        <h2 class="section-title d-inline-block">Sportivo dalam Angka</h2>
+      </div>
+      <div class="col-md-3 col-6 mb-4">
+        <div class="stat-box">
+          <div class="stat-number">14+</div>
+          <p class="text-muted mb-0">Tahun Pengalaman</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6 mb-4">
+        <div class="stat-box">
+          <div class="stat-number">50+</div>
+          <p class="text-muted mb-0">Cabang Toko</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6 mb-4">
+        <div class="stat-box">
+          <div class="stat-number">10K+</div>
+          <p class="text-muted mb-0">Produk Tersedia</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6 mb-4">
+        <div class="stat-box">
+          <div class="stat-number">500K+</div>
+          <p class="text-muted mb-0">Pelanggan Setia</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="row mb-5">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <div class="info-box">
+          <div class="icon-circle">
+            <i class="bi bi-bullseye"></i>
+          </div>
+          <h3 class="mb-3">Misi Kami</h3>
+          <p>
+            Menjadi mitra terpercaya dalam menyediakan perlengkapan olahraga
+            berkualitas tinggi yang mendukung masyarakat Indonesia untuk hidup
+            lebih sehat dan aktif.
+          </p>
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              Kualitas produk terjamin
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="promopage.html">
-                <i class="bi bi-percent me-1"></i>Promo
-              </a>
+            <li class="mb-2">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              Harga kompetitif
             </li>
-            <li class="nav-item">
-              <a class="nav-link position-relative" href="keranjang.html">
-                <i class="bi bi-cart3 me-1"></i>Keranjang
-                <span
-                  id="cartBadge"
-                  class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
-                >
-                  0
-                </span>
-              </a>
+            <li class="mb-2">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              Layanan pelanggan terbaik
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="kontak.html">
-                <i class="bi bi-telephone me-1"></i>Kontak
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="informasi.html">
-                <i class="bi bi-info-circle me-1"></i>Informasi
-              </a>
-            </li>
-            <li class="nav-item dropdown">
-              <a
-                class="nav-link dropdown-toggle"
-                id="produkpage"
-                href="#"
-                role="button"
-                data-bs-toggle="dropdown"
-              >
-                <i class="bi bi-grid-3x3-gap me-1"></i>Produk
-              </a>
-              <ul class="dropdown-menu">
-                <li>
-                  <a class="dropdown-item" href="perlengkapan.html"
-                    >Perlengkapan Olahraga</a
-                  >
-                </li>
-                <li>
-                  <a class="dropdown-item" href="perlengkapanfitness.html"
-                    >Perlengkapan Fitness</a
-                  >
-                </li>
-                <li>
-                  <a class="dropdown-item" href="perlengkapanoutdoor.html"
-                    >Perlengkapan Outdoor</a
-                  >
-                </li>
-                <li>
-                  <a class="dropdown-item" href="perlengkapancamp.html"
-                    >Perlengkapan Camping</a
-                  >
-                </li>
-                <li><hr class="dropdown-divider" /></li>
-                <li>
-                  <a class="dropdown-item" href="semuaprodukpage.html"
-                    ><i class="bi bi-grid-3x3 me-2"></i>Semua Produk</a
-                  >
-                </li>
-              </ul>
+            <li>
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              Pengiriman cepat dan aman
             </li>
           </ul>
         </div>
       </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-8">
-            <h1 class="display-5 fw-bold mb-3">Tentang Sportivo</h1>
-            <p class="lead mb-4">
-              Lebih dari 10 tahun menyediakan perlengkapan olahraga terbaik
-              dengan kualitas premium dan harga terjangkau untuk mendukung gaya
-              hidup aktif masyarakat Indonesia.
-            </p>
-            <div class="d-flex gap-3">
-              <a href="semuaprodukpage.html" class="btn btn-warning">
-                <i class="bi bi-bag me-2"></i>Belanja Sekarang
-              </a>
-              <a href="kontak.html" class="btn btn-outline-light">
-                <i class="bi bi-chat-left-text me-2"></i>Hubungi Kami
-              </a>
-            </div>
+      <div class="col-lg-6">
+        <div class="info-box">
+          <div class="icon-circle">
+            <i class="bi bi-star-fill"></i>
           </div>
-          <div class="col-lg-4 text-center">
-            <i class="bi bi-lightning-charge-fill display-1 text-warning"></i>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Main Content -->
-    <div class="container my-5">
-      <!-- Stats Section -->
-      <div class="row mb-5">
-        <div class="col-12 text-center mb-4">
-          <h2 class="section-title d-inline-block">Sportivo dalam Angka</h2>
-        </div>
-        <div class="col-md-3 col-6 mb-4">
-          <div class="stat-box">
-            <div class="stat-number">14+</div>
-            <p class="text-muted mb-0">Tahun Pengalaman</p>
-          </div>
-        </div>
-        <div class="col-md-3 col-6 mb-4">
-          <div class="stat-box">
-            <div class="stat-number">50+</div>
-            <p class="text-muted mb-0">Cabang Toko</p>
-          </div>
-        </div>
-        <div class="col-md-3 col-6 mb-4">
-          <div class="stat-box">
-            <div class="stat-number">10K+</div>
-            <p class="text-muted mb-0">Produk Tersedia</p>
-          </div>
-        </div>
-        <div class="col-md-3 col-6 mb-4">
-          <div class="stat-box">
-            <div class="stat-number">500K+</div>
-            <p class="text-muted mb-0">Pelanggan Setia</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- About Section -->
-      <div class="row mb-5">
-        <div class="col-lg-6 mb-4 mb-lg-0">
-          <div class="info-box">
-            <div class="icon-circle">
-              <i class="bi bi-bullseye"></i>
-            </div>
-            <h3 class="mb-3">Misi Kami</h3>
-            <p>
-              Menjadi mitra terpercaya dalam menyediakan perlengkapan olahraga
-              berkualitas tinggi yang mendukung masyarakat Indonesia untuk hidup
-              lebih sehat dan aktif.
-            </p>
-            <ul class="list-unstyled">
-              <li class="mb-2">
-                <i class="bi bi-check-circle-fill text-success me-2"></i>
-                Kualitas produk terjamin
-              </li>
-              <li class="mb-2">
-                <i class="bi bi-check-circle-fill text-success me-2"></i>
-                Harga kompetitif
-              </li>
-              <li class="mb-2">
-                <i class="bi bi-check-circle-fill text-success me-2"></i>
-                Layanan pelanggan terbaik
-              </li>
-              <li>
-                <i class="bi bi-check-circle-fill text-success me-2"></i>
-                Pengiriman cepat dan aman
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-lg-6">
-          <div class="info-box">
-            <div class="icon-circle">
-              <i class="bi bi-star-fill"></i>
-            </div>
-            <h3 class="mb-3">Nilai Kami</h3>
-            <p>
-              Sportivo berdiri di atas nilai-nilai inti yang membedakan kami
-              dari yang lain:
-            </p>
-            <div class="row">
-              <div class="col-md-6 mb-3">
-                <h6>
-                  <i class="bi bi-shield-check text-purple me-2"></i>Kepercayaan
-                </h6>
-                <p class="small text-muted">
-                  Setiap produk dijamin original dan berkualitas
-                </p>
-              </div>
-              <div class="col-md-6 mb-3">
-                <h6><i class="bi bi-heart text-purple me-2"></i>Komitmen</h6>
-                <p class="small text-muted">
-                  Peduli terhadap kepuasan pelanggan
-                </p>
-              </div>
-              <div class="col-md-6">
-                <h6><i class="bi bi-lightning text-purple me-2"></i>Inovasi</h6>
-                <p class="small text-muted">Terus update produk terbaru</p>
-              </div>
-              <div class="col-md-6">
-                <h6><i class="bi bi-people text-purple me-2"></i>Komunitas</h6>
-                <p class="small text-muted">Mendukung komunitas olahraga</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Services Section -->
-      <div class="row mb-5">
-        <div class="col-12 text-center mb-4">
-          <h2 class="section-title d-inline-block">Layanan Kami</h2>
-        </div>
-        <div class="col-md-4 mb-4">
-          <div class="text-center p-4">
-            <i class="bi bi-truck feature-icon"></i>
-            <h4>Gratis Ongkir</h4>
-            <p class="text-muted">
-              Gratis pengiriman untuk pembelian di atas Rp 300.000 ke seluruh
-              Indonesia.
-            </p>
-          </div>
-        </div>
-        <div class="col-md-4 mb-4">
-          <div class="text-center p-4">
-            <i class="bi bi-arrow-left-right feature-icon"></i>
-            <h4>Garansi Produk</h4>
-            <p class="text-muted">
-              Garansi 30 hari untuk semua produk dan pengembalian mudah.
-            </p>
-          </div>
-        </div>
-        <div class="col-md-4 mb-4">
-          <div class="text-center p-4">
-            <i class="bi bi-headset feature-icon"></i>
-            <h4>Support 24/7</h4>
-            <p class="text-muted">
-              Tim customer service siap membantu Anda kapan saja.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="row">
-        <div class="col-lg-8">
-          <div class="info-box">
-            <h3 class="section-title mb-4">Informasi Toko</h3>
-            <div class="row">
-              <div class="col-md-6 mb-4">
-                <h5>
-                  <i class="bi bi-shop text-purple me-2"></i>Store Information
-                </h5>
-                <p class="mb-2">
-                  <strong>Alamat:</strong><br />
-                  Jl. Lenteng Agung Raya No. 20, Jakarta Selatan, DKI Jakarta
-                </p>
-                <p class="mb-2">
-                  <strong>Telepon:</strong><br />
-                  <a href="tel:+62215551234" class="contact-link">
-                    (021) 555-1234
-                  </a>
-                </p>
-              </div>
-              <div class="col-md-6 mb-4">
-                <h5>
-                  <i class="bi bi-clock text-purple me-2"></i>Jam Operasional
-                </h5>
-                <p class="mb-2">
-                  <strong>Senin - Jumat:</strong><br />
-                  08:00 - 21:00 WIB
-                </p>
-                <p class="mb-2">
-                  <strong>Sabtu - Minggu:</strong><br />
-                  09:00 - 18:00 WIB
-                </p>
-              </div>
-            </div>
-            <div class="mt-3">
-              <h5><i class="bi bi-envelope text-purple me-2"></i>Email</h5>
-              <p class="mb-2">
-                <strong>Customer Service:</strong><br />
-                <a href="mailto:cs@sportivo.com" class="contact-link">
-                  cs@sportivo.com
-                </a>
-              </p>
-              <p>
-                <strong>Kerjasama:</strong><br />
-                <a href="mailto:partnership@sportivo.com" class="contact-link">
-                  partnership@sportivo.com
-                </a>
+          <h3 class="mb-3">Nilai Kami</h3>
+          <p>
+            Sportivo berdiri di atas nilai-nilai inti yang membedakan kami
+            dari yang lain:
+          </p>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <h6>
+                <i class="bi bi-shield-check text-purple me-2"></i>Kepercayaan
+              </h6>
+              <p class="small text-muted">
+                Setiap produk dijamin original dan berkualitas
               </p>
             </div>
-          </div>
-        </div>
-        <div class="col-lg-4">
-          <div class="contact-info h-100">
-            <h4 class="mb-4">Butuh Bantuan?</h4>
-            <p class="mb-4">
-              Tim support kami siap membantu Anda dengan pertanyaan seputar
-              produk, pemesanan, atau informasi lainnya.
-            </p>
-            <div class="d-grid gap-2">
-              <a href="kontak.html" class="btn btn-purple">
-                <i class="bi bi-chat-left-text me-2"></i>Hubungi Customer
-                Service
-              </a>
-              <a href="semuaprodukpage.html" class="btn btn-outline-purple">
-                <i class="bi bi-bag me-2"></i>Lihat Katalog Produk
-              </a>
+            <div class="col-md-6 mb-3">
+              <h6><i class="bi bi-heart text-purple me-2"></i>Komitmen</h6>
+              <p class="small text-muted">
+                Peduli terhadap kepuasan pelanggan
+              </p>
+            </div>
+            <div class="col-md-6">
+              <h6><i class="bi bi-lightning text-purple me-2"></i>Inovasi</h6>
+              <p class="small text-muted">Terus update produk terbaru</p>
+            </div>
+            <div class="col-md-6">
+              <h6><i class="bi bi-people text-purple me-2"></i>Komunitas</h6>
+              <p class="small text-muted">Mendukung komunitas olahraga</p>
             </div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Footer -->
-    <footer class="bg-dark text-white py-4 mt-5">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-md-6">
-            <h5 class="mb-3">
-              <i class="bi bi-lightning-charge-fill text-warning me-2"></i
-              >Sportivo
-            </h5>
-            <p class="mb-0 small">
-              Toko perlengkapan olahraga terpercaya sejak 2010
-            </p>
-          </div>
-          <div class="col-md-6 text-md-end">
-            <div class="d-flex justify-content-md-end gap-3">
-              <a href="index.html" class="text-white text-decoration-none"
-                >Home</a
-              >
-              <a href="promopage.html" class="text-white text-decoration-none"
-                >Promo</a
-              >
-              <a href="kontak.html" class="text-white text-decoration-none"
-                >Kontak</a
-              >
-              <a href="informasi.html" class="text-white text-decoration-none"
-                >Informasi</a
-              >
+    <!-- Services Section -->
+    <div class="row mb-5">
+      <div class="col-12 text-center mb-4">
+        <h2 class="section-title d-inline-block">Layanan Kami</h2>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="text-center p-4">
+          <i class="bi bi-truck feature-icon"></i>
+          <h4>Gratis Ongkir</h4>
+          <p class="text-muted">
+            Gratis pengiriman untuk pembelian di atas Rp 300.000 ke seluruh
+            Indonesia.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="text-center p-4">
+          <i class="bi bi-arrow-left-right feature-icon"></i>
+          <h4>Garansi Produk</h4>
+          <p class="text-muted">
+            Garansi 30 hari untuk semua produk dan pengembalian mudah.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="text-center p-4">
+          <i class="bi bi-headset feature-icon"></i>
+          <h4>Support 24/7</h4>
+          <p class="text-muted">
+            Tim customer service siap membantu Anda kapan saja.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="row">
+      <div class="col-lg-8">
+        <div class="info-box">
+          <h3 class="section-title mb-4">Informasi Toko</h3>
+          <div class="row">
+            <div class="col-md-6 mb-4">
+              <h5>
+                <i class="bi bi-shop text-purple me-2"></i>Store Information
+              </h5>
+              <p class="mb-2">
+                <strong>Alamat:</strong><br />
+                Jl. Lenteng Agung Raya No. 20, Jakarta Selatan, DKI Jakarta
+              </p>
+              <p class="mb-2">
+                <strong>Telepon:</strong><br />
+                <a href="tel:+62215551234" class="contact-link">
+                  (021) 555-1234
+                </a>
+              </p>
             </div>
-            <p class="mt-3 mb-0 small">
-              &copy; 2025 Sportivo. All rights reserved.
+            <div class="col-md-6 mb-4">
+              <h5>
+                <i class="bi bi-clock text-purple me-2"></i>Jam Operasional
+              </h5>
+              <p class="mb-2">
+                <strong>Senin - Jumat:</strong><br />
+                08:00 - 21:00 WIB
+              </p>
+              <p class="mb-2">
+                <strong>Sabtu - Minggu:</strong><br />
+                09:00 - 18:00 WIB
+              </p>
+            </div>
+          </div>
+          <div class="mt-3">
+            <h5><i class="bi bi-envelope text-purple me-2"></i>Email</h5>
+            <p class="mb-2">
+              <strong>Customer Service:</strong><br />
+              <a href="mailto:cs@sportivo.com" class="contact-link">
+                cs@sportivo.com
+              </a>
+            </p>
+            <p>
+              <strong>Kerjasama:</strong><br />
+              <a href="mailto:partnership@sportivo.com" class="contact-link">
+                partnership@sportivo.com
+              </a>
             </p>
           </div>
         </div>
       </div>
-    </footer>
+      <div class="col-lg-4">
+        <div class="contact-info h-100">
+          <h4 class="mb-4">Butuh Bantuan?</h4>
+          <p class="mb-4">
+            Tim support kami siap membantu Anda dengan pertanyaan seputar
+            produk, pemesanan, atau informasi lainnya.
+          </p>
+          <div class="d-grid gap-2">
+            <a href="kontak.html" class="btn btn-purple">
+              <i class="bi bi-chat-left-text me-2"></i>Hubungi Customer
+              Service
+            </a>
+            <a href="semuaprodukpage.html" class="btn btn-outline-purple">
+              <i class="bi bi-bag me-2"></i>Lihat Katalog Produk
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="src/js/script.js"></script>
-  </body>
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h5 class="mb-3">
+            <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Sportivo
+          </h5>
+          <p class="mb-0 small">
+            Toko perlengkapan olahraga terpercaya sejak 2010
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="d-flex justify-content-md-end gap-3">
+            <a href="index.html" class="text-white text-decoration-none">Home</a>
+            <a href="promopage.html" class="text-white text-decoration-none">Promo</a>
+            <a href="kontak.html" class="text-white text-decoration-none">Kontak</a>
+            <a href="informasi.html" class="text-white text-decoration-none">Informasi</a>
+          </div>
+          <p class="mt-3 mb-0 small">
+            &copy; 2025 Sportivo. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="src/js/script.js"></script>
+  <script>
+    document.getElementById('themeToggle').addEventListener('click', function () {
+      const html = document.documentElement;
+      const isDark = html.getAttribute('data-theme') === 'dark';
+
+      if (isDark) {
+        html.removeAttribute('data-theme');
+        this.innerHTML = '<i class="bi bi-moon-fill me-1"></i> Mode Gelap';
+        localStorage.setItem('theme', 'light');
+      } else {
+        html.setAttribute('data-theme', 'dark');
+        this.innerHTML = '<i class="bi bi-sun-fill me-1"></i> Mode Terang';
+        localStorage.setItem('theme', 'dark');
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+      const savedTheme = localStorage.getItem('theme');
+      const themeToggle = document.getElementById('themeToggle');
+
+      if (savedTheme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        if (themeToggle) {
+          themeToggle.innerHTML = '<i class="bi bi-sun-fill me-1"></i> Mode Terang';
+        }
+      }
+    });
+  </script>
+</body>
+
 </html>
